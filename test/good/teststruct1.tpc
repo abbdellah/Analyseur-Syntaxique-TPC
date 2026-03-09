@@ -1,0 +1,6 @@
+struct engine { int rpms; };
+struct aircraft { int height, width; struct engine motor; };
+struct aircraft plane;
+int main(void) {
+  return 0;
+}

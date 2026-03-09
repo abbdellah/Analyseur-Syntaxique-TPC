@@ -1,0 +1,23 @@
+struct engine{
+    int power;
+    char type;
+};
+
+struct aircraft {
+int height, width;
+struct engine motor;
+};
+
+int main(void){
+    int a,b;
+    char c;
+    a = 1;
+    b = 6;
+    c = '\t';
+    a=a+3;
+    a = a-b;
+    if(a == 5){
+        b = 7;
+    }
+    return 0;
+}

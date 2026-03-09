@@ -1,0 +1,9 @@
+struct point { int x, y; };
+int main(void) {
+  struct point a, b;
+  a.x = 1;
+  b = a;
+  return 0;
+}
+
+cjevijoebkjqs; :cbqc

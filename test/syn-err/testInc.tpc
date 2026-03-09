@@ -1,0 +1,11 @@
+int main(void){
+    int a = 2;
+    b = 5;
+    b+=a;
+    boolean t = true;
+    if(b == 7 && t){
+        a-=9;
+        b*=3;
+    }
+    return 0;
+}
